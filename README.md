@@ -126,7 +126,6 @@ node-bnbot/
 
 ## 관련 링크
 
-- [추억팔이용으로 피쉬서버 빵글이 봇을 구현해 봤습니다.](https://youtu.be/_KU8C69mED4)
 - [Player-vs-Player Gaming Network (PvPGN)](https://github.com/pvpgn)
 
 ## 라이선스
